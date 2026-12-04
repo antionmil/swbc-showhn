@@ -43,7 +43,7 @@
 {"i":"50712786","t":"Show HN: ToHD – Free in-browser video upscaler running Real-ESRGAN on WebGPU","p":1,"c":0,"s":1796118225}
 {"i":"50712808","t":"Show HN: Dense-Armor 1.7.2 – Numerically stable online and deep learning toolkit","p":1,"c":0,"s":1796118438}
 {"i":"50712980","t":"Show HN: Spidey, free SEO crawler app with a local MCP server","p":2,"c":0,"s":1796119797}
-{"i":"50713008","t":"Show HN: Age of Empires II HD decompiled to C++, playable in the browser","p":14,"c":15,"s":1796119971}
+{"i":"50713008","t":"Show HN: Age of Empires II HD decompiled to C++, playable in the browser","p":15,"c":15,"s":1796119971}
 {"i":"50713065","t":"Show HN: Postcss-autofluid – fluid Tailwind styles via CSS @functions","p":4,"c":0,"s":1796120536}
 {"i":"50713090","t":"Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)","p":2,"c":0,"s":1796120773}
 {"i":"50713166","t":"Show HN: Bifrost / Heimdall,Reducing LLM's KV Cache and Train on Single 16GB GPU","p":1,"c":0,"s":1796121389}
@@ -53,7 +53,7 @@
 {"i":"50713310","t":"Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents","p":1,"c":0,"s":1796122570}
 {"i":"50713320","t":"Show HN: I recorded Polymarket and Kalshi every minute for a month","p":1,"c":1,"s":1796122653}
 {"i":"50713483","t":"Show HN: Graffiti Letters, free graffiti text generator (PNG/SVG, no sign up)","p":3,"c":1,"s":1796124002}
-{"i":"50713581","t":"Show HN: A GUI for polishing the text your coding agent writes","p":227,"c":102,"s":1796124590}
+{"i":"50713581","t":"Show HN: A GUI for polishing the text your coding agent writes","p":233,"c":102,"s":1796124590}
 {"i":"50713619","t":"Show HN: Litmus NVR – Local AI NVR that follows people across your cameras","p":5,"c":0,"s":1796124894}
 {"i":"50713693","t":"Show HN: Built another Claude Code memory plugin","p":1,"c":0,"s":1796125429}
 {"i":"50713729","t":"Show HN: RapidRAW, my open-source RAW editor, now edits video","p":1,"c":1,"s":1796125620}
@@ -82,7 +82,7 @@
 {"i":"50714503","t":"Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents","p":2,"c":0,"s":1796130484}
 {"i":"50714552","t":"Show HN: Open-source pytrends alternative with Google Ads anchor calibration","p":1,"c":0,"s":1796130721}
 {"i":"50714564","t":"Show HN: We built a causal engine from zero that learns in constant memory","p":6,"c":1,"s":1796130767}
-{"i":"50714575","t":"Show HN: Explorable map of NeurIPS 2026, organized by research question","p":2,"c":0,"s":1796130860}
+{"i":"50714575","t":"Show HN: Explorable map of NeurIPS 2026, organized by research question","p":3,"c":0,"s":1796130860}
 {"i":"50714613","t":"Show HN: Prefixwise – find out why your LLM prompt cache missed","p":1,"c":0,"s":1796131057}
 {"i":"50714615","t":"Show HN: PepPlotter – Peptide reconstitution calculator with syringe visualizer","p":1,"c":0,"s":1796131078}
 {"i":"50714629","t":"Show HN: Cadence – a 20-second speaking demo that shows where your answer drifts","p":1,"c":0,"s":1796131152}
@@ -117,7 +117,7 @@
 {"i":"50715344","t":"Show HN: Aamt – a single-file AI format that runs locally and repairs itself","p":3,"c":0,"s":1796134751}
 {"i":"50715353","t":"Show HN: SilenceProof – check an agent's \"nobody woke me\" claim against its log","p":2,"c":0,"s":1796134791}
 {"i":"50715407","t":"Show HN: AlmondPass – a local-first password manager in one static executable","p":1,"c":1,"s":1796135051}
-{"i":"50715415","t":"Show HN: GoModel – an open-source AI gateway – LiteLLM alternative","p":65,"c":36,"s":1796135092}
+{"i":"50715415","t":"Show HN: GoModel – an open-source AI gateway – LiteLLM alternative","p":66,"c":37,"s":1796135092}
 {"i":"50715425","t":"Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform","p":4,"c":0,"s":1796135153}
 {"i":"50715503","t":"Show HN: Codex/Claude-style Tab follow-up prompts for Google Antigravity (Rust)","p":1,"c":0,"s":1796135472}
 {"i":"50715512","t":"Show HN: Subscriber.dev – open-source alternative to Loops","p":4,"c":0,"s":1796135540}
@@ -152,7 +152,7 @@
 {"i":"50717021","t":"Show HN: MiniMail, an open source alternative to Spark email","p":1,"c":3,"s":1796142442}
 {"i":"50717031","t":"Show HN: Depfix – Dependabot for SDKs that also fixes the code a bump breaks","p":1,"c":0,"s":1796142486}
 {"i":"50717094","t":"Show HN: Private Serverless Pi Agents with Matrix Runpod, and Openrouter","p":2,"c":0,"s":1796142805}
-{"i":"50717108","t":"Show HN: My free tools list for grow X posts reach","p":1,"c":0,"s":1796142874}
+{"i":"50717108","t":"Show HN: My free tools list for grow X posts reach","p":3,"c":0,"s":1796142874}
 {"i":"50717116","t":"Show HN: Leaktap, find and scrub secrets in Claude/Codex/MCP logs","p":1,"c":0,"s":1796142900}
 {"i":"50717117","t":"Show HN: Photo Museum – Walk around a tiny 3D museum made of your photos","p":1,"c":0,"s":1796142902}
 {"i":"50717155","t":"Show HN: Mference – Pvt everyday AI for everyday Macs","p":1,"c":0,"s":1796143039}
@@ -188,7 +188,7 @@
 {"i":"50718644","t":"Show HN: Imgt – Self-hosted image optimization on Cloudflare","p":4,"c":0,"s":1796148507}
 {"i":"50718669","t":"Show HN: Type anything, knit a real sweater","p":14,"c":5,"s":1796148626}
 {"i":"50718842","t":"Show HN: Fretlark – Turn Guitar Pro files into playable links","p":6,"c":0,"s":1796149332}
-{"i":"50718880","t":"Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs","p":6,"c":0,"s":1796149487}
+{"i":"50718880","t":"Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs","p":7,"c":1,"s":1796149487}
 {"i":"50719147","t":"Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?","p":10,"c":0,"s":1796150584}
 {"i":"50719187","t":"Show HN: NetQmon – Self-hosted eBPF and nDPI network monitor for OpenWrt","p":1,"c":0,"s":1796150771}
 {"i":"50719259","t":"Show HN: Clamoebar – Claude Code sessions as pixel amoebas in your Linux bar","p":1,"c":0,"s":1796151067}
@@ -235,7 +235,7 @@
 {"i":"50722194","t":"Show HN: Run any coding agent in our own cloud from your phone (OSS)","p":2,"c":1,"s":1796165541}
 {"i":"50722290","t":"Show HN: async-anywhere, a Python library for crossing between async/sync code","p":5,"c":0,"s":1796166126}
 {"i":"50722673","t":"Show HN: JTorrent - Download and stream torrents in the browser","p":3,"c":0,"s":1796167998}
-{"i":"50723509","t":"Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API)","p":4,"c":0,"s":1796172730}
+{"i":"50723509","t":"Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API)","p":5,"c":0,"s":1796172730}
 {"i":"50723639","t":"Show HN: Gymtype – A Gym for Coding and Typing","p":1,"c":0,"s":1796173605}
 {"i":"50723720","t":"Show HN: Trace, an iPhone reader with offline text-to-speech","p":3,"c":0,"s":1796174136}
 {"i":"50723785","t":"Show HN: Get HN Jobs","p":7,"c":0,"s":1796174613}
@@ -243,12 +243,12 @@
 {"i":"50724269","t":"Show HN: Spend Warren Buffett Money – In Tribute to the Oracle of Omaha","p":2,"c":0,"s":1796178827}
 {"i":"50724309","t":"Show HN: Red Yarn Reader, a static, self-hostable screenplay viewer for the web","p":1,"c":0,"s":1796179212}
 {"i":"50724342","t":"Show HN: BannedWhere – scan a US food barcode, see what Europe (EU) bans in it","p":9,"c":0,"s":1796179447}
-{"i":"50724474","t":"Show HN: RustPost – Self-hosted mail suite in a single Rust binary (AGPL)","p":6,"c":0,"s":1796180569}
+{"i":"50724474","t":"Show HN: RustPost – Self-hosted mail suite in a single Rust binary (AGPL)","p":7,"c":0,"s":1796180569}
 {"i":"50724549","t":"Show HN: Mizan – Local-first 5-agent control plane, zero-dep Node 24 stdio MCP","p":2,"c":0,"s":1796181236}
 {"i":"50724604","t":"Show HN: Clay.site, website hosting you run from inside Claude and ChatGPT","p":1,"c":0,"s":1796181703}
 {"i":"50724638","t":"Show HN: Compunity – Windows Search on Steroids (Local AI)","p":6,"c":6,"s":1796182260}
 {"i":"50724683","t":"Show HN: Footnote – A project tracker that updates itself from notes and Git","p":5,"c":0,"s":1796182643}
-{"i":"50724857","t":"Show HN: Open-Source Tour of Python","p":16,"c":2,"s":1796184303}
+{"i":"50724857","t":"Show HN: Open-Source Tour of Python","p":17,"c":2,"s":1796184303}
 {"i":"50725034","t":"Show HN: Twelve harness experiments on a 4B laptop model, eleven were null","p":2,"c":0,"s":1796185825}
 {"i":"50725038","t":"Show HN: Spire Survivors – Slay the Spire × Vampire Survivors in HTML5 Canvas","p":6,"c":0,"s":1796185844}
 {"i":"50725137","t":"Show HN: Ways of Working = tips for teamwork in global groups and cultures","p":2,"c":1,"s":1796186863}
@@ -279,7 +279,7 @@
 {"i":"50727137","t":"Show HN: Play – games beside Claude Code while it works","p":2,"c":0,"s":1796205056}
 {"i":"50727145","t":"Show HN: Ukraine Builders – Ukraine reconstruction tenders in one database","p":1,"c":0,"s":1796205177}
 {"i":"50727289","t":"Show HN: I built a Minitel 1B protocol emulator and React UI kit (1200 baud)","p":2,"c":2,"s":1796206430}
-{"i":"50727375","t":"Show HN: Code like a Viking (Hávamál programming language)","p":56,"c":15,"s":1796207265}
+{"i":"50727375","t":"Show HN: Code like a Viking (Hávamál programming language)","p":58,"c":15,"s":1796207265}
 {"i":"50727415","t":"Show HN: AlsoBuilt – Open-source radar to see who's building your idea","p":2,"c":0,"s":1796207584}
 {"i":"50727592","t":"Show HN: Fieldbench - Local WASM/Linux CI bench for CAN-FD, DBC, BLF/MF4 & UDS","p":1,"c":0,"s":1796209104}
 {"i":"50727606","t":"Show HN: Asset Tycoon","p":1,"c":0,"s":1796209231}
@@ -287,7 +287,7 @@
 {"i":"50727689","t":"Show HN: Nvidia Nemotron 3 Diarization on Apple Core AI (Open Source)","p":1,"c":0,"s":1796209931}
 {"i":"50727749","t":"Show HN: KeyTone – Native macOS mechanical keyboard sound app","p":1,"c":0,"s":1796210430}
 {"i":"50727816","t":"Show HN: Oystro – ship AI-written code without reading every line","p":2,"c":1,"s":1796211174}
-{"i":"50727862","t":"Show HN: Strata, a Proved Language for Agents","p":3,"c":1,"s":1796211738}
+{"i":"50727862","t":"Show HN: Strata, a Proved Language for Agents","p":3,"c":3,"s":1796211738}
 {"i":"50727898","t":"Show HN: AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate","p":2,"c":0,"s":1796212110}
 {"i":"50727982","t":"Show HN: Stlify – photo to watertight, printable STL","p":1,"c":0,"s":1796212885}
 {"i":"50728084","t":"Show HN: EvenThen – Yet Another Timer","p":1,"c":0,"s":1796213557}
@@ -315,11 +315,11 @@
 {"i":"50728789","t":"Show HN: Caelix – OpenGraph image API with no headless browser","p":2,"c":0,"s":1796218168}
 {"i":"50728830","t":"Show HN: Nuclear War Sandbox","p":3,"c":3,"s":1796218389}
 {"i":"50728843","t":"Show HN: Match Resume to JD, No signing up needed","p":2,"c":0,"s":1796218445}
-{"i":"50728873","t":"Show HN: Drawdy – A fast, extensible whiteboard for people and AI","p":5,"c":2,"s":1796218642}
+{"i":"50728873","t":"Show HN: Drawdy – A fast, extensible whiteboard for people and AI","p":5,"c":3,"s":1796218642}
 {"i":"50728938","t":"Show HN: Precedent – evidence for system design, for coding agents","p":2,"c":0,"s":1796219018}
 {"i":"50728959","t":"Show HN: SeaLevelMap – Coastlines and ice sheets of the past 500k years","p":6,"c":1,"s":1796219151}
 {"i":"50729015","t":"Show HN: Music Age Test – Zero-login listening age quiz with 8s audio previews","p":1,"c":0,"s":1796219493}
-{"i":"50729052","t":"Show HN: Factorio but with Unreliable Components","p":1,"c":0,"s":1796219672}
+{"i":"50729052","t":"Show HN: Factorio but with Unreliable Components","p":3,"c":0,"s":1796219672}
 {"i":"50729094","t":"Show HN: Prop Firm Drawdown Calculator","p":1,"c":0,"s":1796219952}
 {"i":"50729098","t":"Show HN: Floor plans and 3D in the browser, no account, plans stay local","p":6,"c":2,"s":1796219963}
 {"i":"50729117","t":"Show HN: Tina Staff – Zero-subscription iOS piano note speed trainer with MIDI","p":2,"c":1,"s":1796220042}
@@ -333,18 +333,18 @@
 {"i":"50729185","t":"Show HN: CCToolify – Dev cache cleaner, port finder and app firewall for Mac","p":2,"c":0,"s":1796220320}
 {"i":"50729200","t":"Show HN: Skyofsound – A star map of 6,291 music genres","p":1,"c":0,"s":1796220440}
 {"i":"50729202","t":"Show HN: Modern Desktop/WASM Weaving Software","p":2,"c":0,"s":1796220443}
-{"i":"50729254","t":"Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac","p":4,"c":5,"s":1796220698}
+{"i":"50729254","t":"Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac","p":7,"c":7,"s":1796220698}
 {"i":"50729258","t":"Show HN: Rodeo – I reverse engineered closed CAD formats to build a browser CAD","p":2,"c":0,"s":1796220714}
 {"i":"50729354","t":"Show HN: HomeHarvest, free US home sales and listings in Python","p":1,"c":0,"s":1796221242}
 {"i":"50729362","t":"Show HN: streamable – if Python's stdlib got sync/async concurrent streams","p":1,"c":1,"s":1796221294}
 {"i":"50729401","t":"Show HN: Find fonts supporting all EU languages","p":2,"c":1,"s":1796221437}
-{"i":"50729419","t":"Show HN: Sovrain, single sign on where each company is one file","p":14,"c":0,"s":1796221560}
-{"i":"50729429","t":"Show HN: My kids and I built a game where times tables save the world","p":1,"c":1,"s":1796221604}
+{"i":"50729419","t":"Show HN: Sovrain, single sign on where each company is one file","p":14,"c":1,"s":1796221560}
+{"i":"50729429","t":"Show HN: My kids and I built a game where times tables save the world","p":2,"c":1,"s":1796221604}
 {"i":"50729449","t":"Show HN: ShellMind-Guard – Multi-file security and concurrency verifier in Rust","p":2,"c":0,"s":1796221740}
 {"i":"50729460","t":"Show HN: Scroll any page with a pinch in the air, using your webcam","p":1,"c":0,"s":1796221806}
 {"i":"50729495","t":"Show HN: Every visit streams a new webpage","p":1,"c":0,"s":1796221956}
 {"i":"50729507","t":"Show HN: Matron - Self-releasing software that deploys itself","p":2,"c":0,"s":1796221988}
-{"i":"50729523","t":"Show HN: Dedistock – cheap dedicated servers you can order","p":4,"c":2,"s":1796222114}
+{"i":"50729523","t":"Show HN: Dedistock – cheap dedicated servers you can order","p":5,"c":2,"s":1796222114}
 {"i":"50729541","t":"Show HN: Avatar and Icon Maker – free icons, no account, no ad popups","p":2,"c":0,"s":1796222202}
 {"i":"50729554","t":"Show HN: TurnShift – Google Calendar for Teams","p":1,"c":0,"s":1796222258}
 {"i":"50729618","t":"Show HN: StatementFlow – Browser-local bank PDF parser with $0.01 checks","p":1,"c":0,"s":1796222591}
@@ -358,29 +358,29 @@
 {"i":"50729962","t":"Show HN: 200-line local Python harness to audit AI agent sandbox leaks","p":1,"c":0,"s":1796224009}
 {"i":"50730064","t":"Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS","p":6,"c":2,"s":1796224315}
 {"i":"50730218","t":"Show HN: EVMole – EVM decompiler that doesn't lie to you","p":1,"c":0,"s":1796224851}
-{"i":"50730306","t":"Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU","p":124,"c":54,"s":1796225235}
+{"i":"50730306","t":"Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU","p":161,"c":69,"s":1796225235}
 {"i":"50730361","t":"Show HN: Sound Like Me – learns your voice from how you edit AI drafts","p":1,"c":1,"s":1796225456}
-{"i":"50730416","t":"Show HN: Between Lovable and Claude Design: visually edit your (running) apps","p":1,"c":0,"s":1796225615}
+{"i":"50730416","t":"Show HN: Between Lovable and Claude Design: visually edit your (running) apps","p":2,"c":0,"s":1796225615}
 {"i":"50730417","t":"Show HN: I rebuilt Nasdaq's order book – lagged OFI made predictions worse","p":2,"c":0,"s":1796225620}
 {"i":"50730419","t":"Show HN: Open-source governance gateway for MCP tool servers","p":3,"c":0,"s":1796225626}
-{"i":"50730429","t":"Show HN: Hermoso – Open-source AI marketing platform (ads, posting, email, MCP)","p":4,"c":1,"s":1796225681}
+{"i":"50730429","t":"Show HN: Hermoso – Open-source AI marketing platform (ads, posting, email, MCP)","p":5,"c":1,"s":1796225681}
 {"i":"50730448","t":"Show HN: Desktop app where my coding agents sort it out without me","p":1,"c":0,"s":1796225735}
 {"i":"50730455","t":"Show HN: NextPart – ordered pages for multi-part Reels, TikToks and Shorts","p":2,"c":0,"s":1796225779}
 {"i":"50730501","t":"Show HN: A CLI to check and translate Chrome extension locales","p":1,"c":0,"s":1796225916}
 {"i":"50730575","t":"Show HN: Sirius – Compact code intelligence for Rust and Go coding agents","p":1,"c":0,"s":1796226171}
-{"i":"50730725","t":"Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC","p":89,"c":16,"s":1796226679}
+{"i":"50730725","t":"Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC","p":103,"c":19,"s":1796226679}
 {"i":"50730767","t":"Show HN: Interlock, an open shell command safety classifier","p":7,"c":5,"s":1796226844}
 {"i":"50730842","t":"Show HN: Saucecheck, a menu scanner that ranks every dish for your diet goal","p":1,"c":0,"s":1796227148}
 {"i":"50730866","t":"Show HN: PanelPass, free NEC load calculations for EV chargers and heat pumps","p":1,"c":0,"s":1796227264}
-{"i":"50730875","t":"Show HN: Clerkbox – Drop a client's document pile, get a shareable vault","p":2,"c":0,"s":1796227292}
+{"i":"50730875","t":"Show HN: Clerkbox – Drop a client's document pile, get a shareable vault","p":3,"c":0,"s":1796227292}
 {"i":"50730882","t":"Show HN: Timbre – Make your AI agents sound like you","p":1,"c":0,"s":1796227311}
 {"i":"50730917","t":"Show HN: Claudedvan – a camper van build designed by Claude, in 3D","p":1,"c":0,"s":1796227450}
 {"i":"50731102","t":"Show HN: Yare Vortex – Total, bounded-cost VM with 0-ULP WASM parity and WebGPU","p":2,"c":0,"s":1796228040}
 {"i":"50731131","t":"Show HN: Fishoid has an underwater Christmas tree to decorate and Advent games","p":3,"c":1,"s":1796228139}
-{"i":"50731180","t":"Show HN: Warpgate 0.31 – open-source SSH/RDP/K8s bastion/PAM, now with GitOps","p":3,"c":0,"s":1796228287}
+{"i":"50731180","t":"Show HN: Warpgate 0.31 – open-source SSH/RDP/K8s bastion/PAM, now with GitOps","p":5,"c":0,"s":1796228287}
 {"i":"50731209","t":"Show HN: RadarBG – EU bank statement, e-invoice (XRechnung/ZUGFeRD) & VAT tools","p":2,"c":0,"s":1796228395}
-{"i":"50731263","t":"Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)","p":6,"c":2,"s":1796228572}
-{"i":"50731291","t":"Show HN: Regentis – A self-learning process mining model","p":8,"c":4,"s":1796228657}
+{"i":"50731263","t":"Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)","p":8,"c":6,"s":1796228572}
+{"i":"50731291","t":"Show HN: Regentis – A self-learning process mining model","p":9,"c":4,"s":1796228657}
 {"i":"50731471","t":"Show HN: Constellation, least-permissioned MCP for 100+ services","p":1,"c":0,"s":1796229201}
 {"i":"50731536","t":"Show HN: Play4row, a chess.com-style site for Connect Four","p":1,"c":0,"s":1796229432}
 {"i":"50731729","t":"Show HN: A terminal simulator of free-trial abuse against a sample app","p":2,"c":0,"s":1796230176}
@@ -396,13 +396,13 @@
 {"i":"50732346","t":"Show HN: Site Christmas Tree – Add a Christmas tree to your website","p":1,"c":0,"s":1796232380}
 {"i":"50732351","t":"Show HN: BenchPDF – Convert and redact PDFs in the browser, nothing uploaded","p":1,"c":0,"s":1796232415}
 {"i":"50732554","t":"Show HN: Weft – pay-once time tracking and invoicing, offline, no account","p":1,"c":0,"s":1796233175}
-{"i":"50732629","t":"Show HN: Try Windows Apps in the Browser","p":8,"c":1,"s":1796233485}
+{"i":"50732629","t":"Show HN: Try Windows Apps in the Browser","p":9,"c":1,"s":1796233485}
 {"i":"50732639","t":"Show HN: Agent debugger – easy way to review (and compare) agent logs","p":2,"c":0,"s":1796233530}
 {"i":"50732652","t":"Show HN: I built a retro TV game show you can host from the browser","p":1,"c":0,"s":1796233607}
 {"i":"50732687","t":"Show HN: Updated version of a new prediction market sumo cat fights","p":2,"c":0,"s":1796233736}
 {"i":"50732689","t":"Show HN: S Recorder – Android Screen Recorder in Java with OpenGL ES Crop","p":2,"c":1,"s":1796233739}
 {"i":"50732905","t":"Show HN: Resident – another Local LLM app (that tries not to suck)","p":3,"c":2,"s":1796234615}
-{"i":"50733032","t":"Show HN: Pump Up – Build agentic workflows to grow your startup","p":18,"c":16,"s":1796235160}
+{"i":"50733032","t":"Show HN: Pump Up – Build agentic workflows to grow your startup","p":19,"c":19,"s":1796235160}
 {"i":"50733210","t":"Show HN: AdventForMe – an online advent calendar your friends fill","p":2,"c":0,"s":1796235741}
 {"i":"50733633","t":"Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane","p":6,"c":2,"s":1796236959}
 {"i":"50733764","t":"Show HN: Claude Airlock, or how to spy on a sandboxed Claude Code","p":3,"c":0,"s":1796237306}
@@ -410,27 +410,27 @@
 {"i":"50734425","t":"Show HN: Habit-building game-challenge Spacer (iOS)","p":1,"c":0,"s":1796239409}
 {"i":"50734444","t":"Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch","p":2,"c":1,"s":1796239458}
 {"i":"50734468","t":"Show HN: Diffusion-interface – an agent skill for refining content iteratively","p":2,"c":1,"s":1796239543}
-{"i":"50734547","t":"Show HN: MecoFax – Fax over IP SIP web client written from scratch in Rust","p":2,"c":0,"s":1796239831}
+{"i":"50734547","t":"Show HN: MecoFax – Fax over IP SIP web client written from scratch in Rust","p":3,"c":0,"s":1796239831}
 {"i":"50734636","t":"Show HN: Hydrology and Biome Simulator","p":1,"c":0,"s":1796240115}
-{"i":"50734761","t":"Show HN: Scene.p10node – A handbook of camera angles, shots and film technique","p":22,"c":0,"s":1796240606}
+{"i":"50734761","t":"Show HN: Scene.p10node – A handbook of camera angles, shots and film technique","p":40,"c":0,"s":1796240606}
 {"i":"50735289","t":"Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT","p":2,"c":0,"s":1796242344}
-{"i":"50735356","t":"Show HN: Cubicle – A pixel-art office where AI agents work on your repo","p":3,"c":0,"s":1796242587}
+{"i":"50735356","t":"Show HN: Cubicle – A pixel-art office where AI agents work on your repo","p":3,"c":1,"s":1796242587}
 {"i":"50735513","t":"Show HN: An always-changing audiovisual collage powered by Wikimedia Commons","p":5,"c":2,"s":1796243091}
 {"i":"50735561","t":"Show HN: I made a game about quantum immortality","p":2,"c":0,"s":1796243285}
-{"i":"50735725","t":"Show HN: Rowel – An on-device secrets manager with no account and no server","p":7,"c":0,"s":1796243826}
+{"i":"50735725","t":"Show HN: Rowel – An on-device secrets manager with no account and no server","p":9,"c":0,"s":1796243826}
 {"i":"50735738","t":"Show HN: PayWords – Cut HTTP 402 AI fees from 30¢ to $0.0077 per 1k calls","p":1,"c":0,"s":1796243874}
-{"i":"50735795","t":"Show HN: Open-source guitar practice studio with stem extraction and NAM rigs","p":89,"c":34,"s":1796244038}
+{"i":"50735795","t":"Show HN: Open-source guitar practice studio with stem extraction and NAM rigs","p":176,"c":55,"s":1796244038}
 {"i":"50735812","t":"Show HN: Pogon, a decision queue for Claude Code and Codex agents","p":2,"c":0,"s":1796244090}
 {"i":"50735827","t":"Show HN: I built a free, offline decision picker app inspired by gacha games","p":3,"c":0,"s":1796244127}
 {"i":"50735838","t":"Show HN: Proxea – a defensive reverse proxy that isn't there","p":1,"c":0,"s":1796244172}
 {"i":"50736008","t":"Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks","p":3,"c":0,"s":1796244864}
-{"i":"50736046","t":"Show HN: Fuck it - how I surrendered all my privacy to agents","p":3,"c":14,"s":1796245070}
+{"i":"50736046","t":"Show HN: Fuck it - how I surrendered all my privacy to agents","p":5,"c":15,"s":1796245070}
 {"i":"50736173","t":"Show HN: Kiki-highlight – small fast syntax highligter in Zig","p":1,"c":0,"s":1796245550}
-{"i":"50736226","t":"Show HN: Crossagent – brainstorm and cross-check work with multiple LLMs","p":2,"c":0,"s":1796245783}
+{"i":"50736226","t":"Show HN: Crossagent – brainstorm and cross-check work with multiple LLMs","p":3,"c":0,"s":1796245783}
 {"i":"50736363","t":"Show HN: Opendalfs – fsspec filesystem backed by Apache OpenDAL","p":1,"c":0,"s":1796246324}
 {"i":"50736381","t":"Show HN: Translator – Watch foreign videos from almost any site with subtitles","p":2,"c":0,"s":1796246399}
 {"i":"50736452","t":"Show HN: Rotabell – Open-source, single-container on-call and alert escalation","p":2,"c":0,"s":1796246681}
-{"i":"50736541","t":"Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti","p":3,"c":1,"s":1796247041}
+{"i":"50736541","t":"Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti","p":4,"c":2,"s":1796247041}
 {"i":"50736565","t":"Show HN: Reson – focus music synthesized live in the browser (Web Audio)","p":2,"c":0,"s":1796247153}
 {"i":"50736572","t":"Show HN: Gelato, a fast Rust drop-in replacement for Scoop","p":2,"c":2,"s":1796247181}
 {"i":"50736643","t":"Show HN: Cutzio – Finds the best moments in your video and cuts the rest","p":1,"c":0,"s":1796247457}
@@ -438,29 +438,217 @@
 {"i":"50737047","t":"Show HN: Sibuna a FOSS server for post-quantum cryptography for legacy systems","p":1,"c":0,"s":1796249085}
 {"i":"50737155","t":"Show HN: Look – Minimalistic CSS Framework","p":1,"c":0,"s":1796249505}
 {"i":"50737296","t":"Show HN: AgentKit – Sandboxing AI agents with Linux namespaces","p":3,"c":0,"s":1796250170}
-{"i":"50737371","t":"Show HN: QED – turn Claude Code into a math researcher with a formal toolchain","p":1,"c":0,"s":1796250524}
+{"i":"50737371","t":"Show HN: QED – turn Claude Code into a math researcher with a formal toolchain","p":3,"c":0,"s":1796250524}
 {"i":"50737610","t":"Show HN: Volcano Client: A Rewrite of the Minecraft Client in C++","p":1,"c":1,"s":1796251565}
-{"i":"50737612","t":"Show HN: Tierwyn – A meta-harness for your coding agents","p":1,"c":0,"s":1796251570}
+{"i":"50737612","t":"Show HN: Tierwyn – A meta-harness for your coding agents","p":2,"c":1,"s":1796251570}
 {"i":"50737766","t":"Show HN: Vibefield, a zooming user interface for LLMs","p":2,"c":2,"s":1796252226}
 {"i":"50737980","t":"Show HN: Kantrip is a CLI to switch Kafka client profiles","p":1,"c":0,"s":1796253216}
 {"i":"50738292","t":"Show HN: ForAgent – Private phone numbers for AI agents to call each other","p":1,"c":0,"s":1796254886}
 {"i":"50738352","t":"Show HN: Dissident – Reproducible bf16 refusal abliteration and verification","p":2,"c":0,"s":1796255146}
 {"i":"50738443","t":"Show HN: Shadcn Draw – Mockup web apps using Excalidraw and Shadcn/UI components","p":1,"c":0,"s":1796255616}
 {"i":"50738589","t":"Show HN: Papirhus – A whiteboard for teams working with AI","p":1,"c":0,"s":1796256307}
-{"i":"50738821","t":"Show HN: InfraQuine – Self-replicating AWS Infra plus App that fits in a QR code","p":1,"c":1,"s":1796257450}
+{"i":"50738821","t":"Show HN: InfraQuine – Self-replicating AWS Infra plus App that fits in a QR code","p":2,"c":1,"s":1796257450}
 {"i":"50738836","t":"Show HN: Vestigo – Windows MCP server for driver and application development","p":2,"c":0,"s":1796257516}
 {"i":"50738925","t":"Show HN: A curated list of agentic coding workflows","p":1,"c":0,"s":1796258165}
 {"i":"50739332","t":"Show HN: Akshauhini – Watch your AI agents work and see why they fail","p":1,"c":0,"s":1796261035}
 {"i":"50739421","t":"Show HN: RivetCards – Offline iOS/iPadOS FSRS-6 flashcards (.apkg, Pencil)","p":1,"c":0,"s":1796261620}
 {"i":"50739480","t":"Show HN: Modern WebKit on OS X 10.9 with support for uBlock Origin","p":1,"c":0,"s":1796261999}
 {"i":"50739507","t":"Show HN: Free native Mac apps I built with Claude","p":1,"c":0,"s":1796262141}
-{"i":"50739577","t":"Show HN: I automated saying yes to Claude Code","p":4,"c":2,"s":1796262653}
-{"i":"50739595","t":"Show HN: HeyAtom turning coding agent into a voice AI Assistant","p":2,"c":0,"s":1796262834}
+{"i":"50739577","t":"Show HN: I automated saying yes to Claude Code","p":6,"c":12,"s":1796262653}
+{"i":"50739595","t":"Show HN: HeyAtom turning coding agent into a voice AI Assistant","p":2,"c":1,"s":1796262834}
 {"i":"50739708","t":"Show HN: Marmalade – open-source AEO / GEO tool","p":2,"c":0,"s":1796263434}
 {"i":"50739828","t":"Show HN: TV Remote for iPhone – Control LG/Samsung/Android TV over Wi‑Fi","p":1,"c":0,"s":1796264150}
 {"i":"50739865","t":"Show HN: Arclab, Practice AI-assisted coding interviews","p":1,"c":0,"s":1796264354}
 {"i":"50739968","t":"Show HN: Just Dashboard, open-source Linux management dashboard","p":1,"c":0,"s":1796265355}
 {"i":"50740025","t":"Show HN: Imgtosvg – Browser-Side Image-to-SVG/DXF/EPS Studio via VTracer WASM","p":1,"c":0,"s":1796265930}
-{"i":"50740349","t":"Show HN: A way to find your Spotify Twin","p":3,"c":1,"s":1796268473}
+{"i":"50740349","t":"Show HN: A way to find your Spotify Twin","p":4,"c":2,"s":1796268473}
 {"i":"50740388","t":"Show HN: Interval (FM) Playlist – Tabata and HIIT Playlist Creator","p":1,"c":0,"s":1796268812}
 {"i":"50740449","t":"Show HN: Chengdu Roam – Hand-painted 3D open-world Chengdu in Three.js","p":1,"c":0,"s":1796269378}
+{"i":"50740545","t":"Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent","p":2,"c":0,"s":1796270214}
+{"i":"50740602","t":"Show HN: Little Brisbane","p":1,"c":0,"s":1796270673}
+{"i":"50740691","t":"Show HN: I built an AI website generator with 38 minutes of human input","p":2,"c":1,"s":1796271444}
+{"i":"50740889","t":"Show HN: Self-hosted Docker image registry. One container, two simple accounts","p":49,"c":32,"s":1796273614}
+{"i":"50740918","t":"Show HN: Navigators Insights – Cross-channel tech and research signal desk","p":1,"c":0,"s":1796273857}
+{"i":"50740941","t":"Show HN: Libniji/Yohane Linux","p":3,"c":0,"s":1796274100}
+{"i":"50740974","t":"Show HN: SolidWorks but Open Source","p":6,"c":5,"s":1796274480}
+{"i":"50741037","t":"Show HN: DataRanger – test a data fix against source totals before applying it","p":1,"c":0,"s":1796274984}
+{"i":"50741149","t":"Show HN: NexusTools – Local-first AI workspace for Markdown, PDFs, and text","p":1,"c":0,"s":1796275952}
+{"i":"50741191","t":"Show HN: Hand drawn train over real photo and light animation","p":1,"c":0,"s":1796276358}
+{"i":"50741219","t":"Show HN: Quilzo – Control plane with policy, approvals and signed logs for agent","p":2,"c":0,"s":1796276664}
+{"i":"50741233","t":"Show HN: Pool Club Live – 3D pool in the browser, online ranked","p":2,"c":1,"s":1796276759}
+{"i":"50741361","t":"Show HN: debian-on-fuchsia - Run an unmodified Debian graphically on Fuchsia","p":1,"c":0,"s":1796277666}
+{"i":"50741542","t":"Show HN: Get Bingo Card – free 2027 goal bingo card maker, no sign-up","p":1,"c":0,"s":1796279231}
+{"i":"50741593","t":"Show HN: Copyable hex palettes for all 12 seasonal color types","p":1,"c":0,"s":1796279680}
+{"i":"50741594","t":"Show HN: Nutation is a browser extension for translating pages efficiently","p":1,"c":0,"s":1796279691}
+{"i":"50741720","t":"Show HN: Custom X64-86 Operating System Written from Scratch","p":7,"c":5,"s":1796280672}
+{"i":"50741778","t":"Show HN: Lekhan – an agent skill that makes print-ready PDFs","p":2,"c":0,"s":1796281054}
+{"i":"50741794","t":"Show HN: A free advent calendar your friends fill with notes","p":1,"c":0,"s":1796281176}
+{"i":"50742004","t":"Show HN: Advent Calendar filled by your friends","p":1,"c":0,"s":1796282548}
+{"i":"50742291","t":"Show HN: Free Short Interest API","p":1,"c":0,"s":1796284678}
+{"i":"50742319","t":"Show HN: Screen Size Comparison – Will two monitors fit on my desk?","p":1,"c":1,"s":1796284859}
+{"i":"50742379","t":"Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios","p":264,"c":87,"s":1796285271}
+{"i":"50742460","t":"Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance","p":1,"c":0,"s":1796285788}
+{"i":"50742779","t":"Show HN: Asak – cross-platform audio recording/playback CLI tool written in Rust","p":2,"c":0,"s":1796288031}
+{"i":"50742903","t":"Show HN: AgentProof – A flight recorder for Claude Code and MCP agents","p":1,"c":0,"s":1796288860}
+{"i":"50742948","t":"Show HN: Xbintsc – A self-hosting TypeScript AOT compiler targeting LLVM IR","p":2,"c":0,"s":1796289227}
+{"i":"50743054","t":"Show HN: I built a playground for open problems in science and math","p":1,"c":0,"s":1796289959}
+{"i":"50743200","t":"Show HN: Find out your dominant planet easy","p":1,"c":0,"s":1796290859}
+{"i":"50743347","t":"Show HN: Mail real USPS postcards, Certified Mail and EDDM via web, MCP, x402","p":1,"c":0,"s":1796291806}
+{"i":"50743744","t":"Show HN: Hemmingway Cloud – up to 1,500 tok/s per user for Inkling 2 Mini","p":2,"c":0,"s":1796294920}
+{"i":"50743781","t":"Show HN: Omasheet – A Spreadsheet with Exact Numerics","p":2,"c":1,"s":1796295134}
+{"i":"50743848","t":"Show HN: Cactorial, a Mac app that lets your AI agent make updatable tutorials","p":4,"c":0,"s":1796295614}
+{"i":"50743988","t":"Show HN: BPM Finder – In-browser tempo detector for full audio files","p":4,"c":1,"s":1796296528}
+{"i":"50743989","t":"Show HN: WordForge – a vocabulary battle game for English learners","p":3,"c":0,"s":1796296528}
+{"i":"50743998","t":"Show HN: Terminal UI Examples and Themes","p":2,"c":0,"s":1796296560}
+{"i":"50744020","t":"Show HN: I built a video editor for agents to automate making good content","p":1,"c":3,"s":1796296676}
+{"i":"50744193","t":"Show HN: A Hybrid post-quantum encryption library","p":1,"c":0,"s":1796297788}
+{"i":"50744326","t":"Show HN: EtherPK Markdown Notes now has native apps","p":1,"c":0,"s":1796298860}
+{"i":"50744342","t":"Show HN: Platform for Crowdfunding Forest Restoration","p":1,"c":0,"s":1796298941}
+{"i":"50744414","t":"Show HN: Draw on my keyboard","p":4,"c":0,"s":1796299422}
+{"i":"50744439","t":"Show HN: Zashiki – See which of your Claude Code sessions is waiting on you","p":1,"c":0,"s":1796299648}
+{"i":"50744461","t":"Show HN: Screen Time History –> track your past usage (NoSub(swear to God))","p":1,"c":0,"s":1796299805}
+{"i":"50744619","t":"Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust","p":90,"c":75,"s":1796300880}
+{"i":"50744625","t":"Show HN: Find your Spotify Wrapped \"audio twin\", no Spotify login","p":2,"c":0,"s":1796300913}
+{"i":"50744631","t":"Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop","p":1,"c":1,"s":1796300943}
+{"i":"50744633","t":"Show HN: Self-hosted Buf-compatible Protobuf registry","p":1,"c":0,"s":1796300946}
+{"i":"50744793","t":"Show HN: Coneshare, an open-source self-hosted DocSend and data room","p":1,"c":0,"s":1796301851}
+{"i":"50744814","t":"Show HN: A simple post-quantum site checker","p":2,"c":0,"s":1796301987}
+{"i":"50744825","t":"Show HN: Even – another opinionated agent workspace","p":1,"c":0,"s":1796302028}
+{"i":"50744830","t":"Show HN: SentraShield Security – a free, open-source cybersecurity template","p":1,"c":0,"s":1796302043}
+{"i":"50744907","t":"Show HN: Three Rust CLIs for Oracle Cloud's Always Free ARM Server","p":1,"c":0,"s":1796302435}
+{"i":"50744989","t":"Show HN: We let our AI chief of staff give our product tour","p":1,"c":0,"s":1796302955}
+{"i":"50745061","t":"Show HN: Dispatchmail – Native iOS client and dashboard for Resend","p":1,"c":0,"s":1796303322}
+{"i":"50745075","t":"Show HN: Ribbonwash – animated mesh gradients from Bézier curves, 19 KB runtime","p":1,"c":0,"s":1796303393}
+{"i":"50745105","t":"Show HN: Tiny 330KB ONNX face detector (humans+pets) and zero-GPL raster-to-SVG","p":1,"c":0,"s":1796303539}
+{"i":"50745169","t":"Show HN: Nova – coding agents that switch subscriptions when one hits its limit","p":1,"c":0,"s":1796303837}
+{"i":"50745213","t":"Show HN: Faro – an open-source desktop SSH and SFTP client","p":1,"c":0,"s":1796304062}
+{"i":"50745288","t":"Show HN: MonkQL – A typed query language LLMs write to scan 13k stocks in 130ms","p":1,"c":0,"s":1796304381}
+{"i":"50745332","t":"Show HN: Pqc-Audit – Audit OpenSSH ML-KEM, TLS 1.3 PQ, and WireGuard PSKs","p":1,"c":0,"s":1796304580}
+{"i":"50745342","t":"Show HN: Advent of Networks '26","p":1,"c":0,"s":1796304602}
+{"i":"50745371","t":"Show HN: ProTracker 2 Clone Android Port","p":1,"c":0,"s":1796304692}
+{"i":"50745432","t":"Show HN: Stuck Hunt – Rex session cleanup game","p":2,"c":0,"s":1796304986}
+{"i":"50745461","t":"Show HN: Mochi runs on-device grammar correction in an iOS keyboard extension","p":2,"c":1,"s":1796305101}
+{"i":"50745498","t":"Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker","p":1,"c":0,"s":1796305263}
+{"i":"50745653","t":"Show HN: Modern Tk with iOS/Android/Web/Wayland/X11 Support","p":2,"c":1,"s":1796305853}
+{"i":"50745772","t":"Show HN: No-Mo open source Mosyle Detector","p":1,"c":0,"s":1796306394}
+{"i":"50745832","t":"Show HN: Cardgine – a tabletop game engine for making online games quickly","p":1,"c":0,"s":1796306634}
+{"i":"50745968","t":"Show HN: Smart AI Keyboard: Translate","p":1,"c":0,"s":1796307166}
+{"i":"50745995","t":"Show HN: AI Keyboard","p":2,"c":0,"s":1796307263}
+{"i":"50746009","t":"Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs","p":134,"c":51,"s":1796307312}
+{"i":"50746026","t":"Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch","p":3,"c":1,"s":1796307390}
+{"i":"50746036","t":"Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra","p":2,"c":0,"s":1796307432}
+{"i":"50746071","t":"Show HN: Pqprobe – test any TLS server for post-quantum key exchange","p":1,"c":0,"s":1796307561}
+{"i":"50746119","t":"Show HN: Find a song's key and tempo locally, nothing uploaded","p":1,"c":1,"s":1796307746}
+{"i":"50746143","t":"Show HN: Six Ai's score each others responses","p":2,"c":3,"s":1796307831}
+{"i":"50746166","t":"Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS","p":3,"c":0,"s":1796307908}
+{"i":"50746244","t":"Show HN: CloudSlash Horizon – Local-First Infra Graph and FinOps TUI in Go","p":1,"c":0,"s":1796308200}
+{"i":"50746304","t":"Show HN: AG-UI, An open protocol for connecting AI agents to front ends","p":1,"c":0,"s":1796308404}
+{"i":"50746388","t":"Show HN: Loops – ad buying and making on autopilot","p":1,"c":0,"s":1796308699}
+{"i":"50746400","t":"Show HN: Who owes whom in the AI buildout, mapped from SEC filings","p":2,"c":0,"s":1796308750}
+{"i":"50746512","t":"Show HN: ShopTools.one – Local-first Shopify CSV validator","p":2,"c":0,"s":1796309246}
+{"i":"50746522","t":"Show HN: Terraform provider for App Store Connect – a fastlane match alternative","p":2,"c":0,"s":1796309284}
+{"i":"50746555","t":"Show HN: SlashLink: Pay-as-you-go Amazon affiliate links that route by country","p":2,"c":0,"s":1796309412}
+{"i":"50746615","t":"Show HN: Sisoco One – UK company checks for AI agents, no API key to try","p":1,"c":0,"s":1796309645}
+{"i":"50746660","t":"Show HN: Fuck it – how I surrendered my privacy to agents","p":14,"c":6,"s":1796309793}
+{"i":"50746752","t":"Show HN: I built a coding agent to learn Harness Engineering","p":2,"c":0,"s":1796310090}
+{"i":"50746757","t":"Show HN: Snowglobe.ski – A Ski and Snowboarding Trip Planner","p":1,"c":1,"s":1796310106}
+{"i":"50746821","t":"Show HN: SkillUnit – build your agent skill from your tests","p":3,"c":1,"s":1796310335}
+{"i":"50746897","t":"Show HN: Cubicle – A pixel campus where AI agents work on your repo as a team","p":1,"c":0,"s":1796310631}
+{"i":"50746912","t":"Show HN: imp – a workflow engine for coding agents","p":1,"c":1,"s":1796310669}
+{"i":"50747123","t":"Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB","p":9,"c":1,"s":1796311390}
+{"i":"50747164","t":"Show HN: I made a vector database that runs on an ESP32","p":1,"c":1,"s":1796311539}
+{"i":"50747204","t":"Show HN: kllm – Free Kaggle GPUs as a local server for Claude Code and opencode","p":1,"c":0,"s":1796311696}
+{"i":"50747216","t":"Show HN: WinSight– Windows crashes in plain English, warns before they happen","p":1,"c":0,"s":1796311743}
+{"i":"50747231","t":"Show HN: Squidmaps – make web maps without code and publish them instantly","p":1,"c":0,"s":1796311785}
+{"i":"50747337","t":"Show HN: MCP Master Tester – test MCP servers locally and in CI","p":1,"c":0,"s":1796312174}
+{"i":"50747360","t":"Show HN: Hijack an AI agent and try to make it overspend","p":1,"c":0,"s":1796312234}
+{"i":"50747457","t":"Show HN: Nogt – Self-hosted remote control for Claude Code","p":2,"c":0,"s":1796312547}
+{"i":"50747466","t":"Show HN: DepthField Photo – a Mac photo editor that knows what you clicked","p":1,"c":0,"s":1796312587}
+{"i":"50747471","t":"Show HN: A CLI to check if an IP address is a VPN exit or Tor","p":2,"c":0,"s":1796312612}
+{"i":"50747517","t":"Show HN: Firakit, 793 two-tone SVG icons and name-based SVG avatars","p":3,"c":2,"s":1796312797}
+{"i":"50747782","t":"Show HN: Plux – Offline-first travel planner and expense splitter (AGPL-3.0)","p":3,"c":4,"s":1796313664}
+{"i":"50747906","t":"Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps","p":20,"c":4,"s":1796314058}
+{"i":"50747955","t":"Show HN: Offrig, a Rust CLI to offload local builds to remote Sandboxes","p":1,"c":0,"s":1796314216}
+{"i":"50748009","t":"Show HN: VeriSky Sail – when to leave on a sailing passage, checked in 5 models","p":1,"c":0,"s":1796314453}
+{"i":"50748072","t":"Show HN: A Python written GameBoy Color emulator survives its 8 MHz clock","p":1,"c":0,"s":1796314683}
+{"i":"50748159","t":"Show HN: 3–5x faster inference for computer vision models, fastforks","p":6,"c":3,"s":1796314946}
+{"i":"50748176","t":"Show HN: Jabhook – Computer Vision for Martial Arts Training","p":1,"c":0,"s":1796314997}
+{"i":"50748193","t":"Show HN: What each Mexican consulate asks in income for a residence visa","p":4,"c":0,"s":1796315041}
+{"i":"50748211","t":"Show HN: Vole – Self-hosted forge that lives in your Git repo","p":1,"c":0,"s":1796315121}
+{"i":"50748437","t":"Show HN: LLM-Sonify – Hear a small LLM think","p":1,"c":0,"s":1796315873}
+{"i":"50748605","t":"Show HN: Privacy-first scam protection for Chrome","p":1,"c":0,"s":1796316597}
+{"i":"50748630","t":"Show HN: AI Texture – Texture existing 3D models from text or images","p":1,"c":0,"s":1796316706}
+{"i":"50748684","t":"Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready","p":6,"c":0,"s":1796316898}
+{"i":"50748756","t":"Show HN: Picky – a lightweight macOS color picker","p":1,"c":0,"s":1796317181}
+{"i":"50748757","t":"Show HN: Audio Siblings – Find your Spotify audio twin and siblings","p":2,"c":1,"s":1796317184}
+{"i":"50748768","t":"Show HN: Orc – Compose coding agents into inspectable workflows","p":2,"c":2,"s":1796317220}
+{"i":"50748790","t":"Show HN: Post-Quantum Searchable List","p":1,"c":1,"s":1796317287}
+{"i":"50748910","t":"Show HN: CodeYam, a free software factory for the coding agent you use","p":3,"c":1,"s":1796317692}
+{"i":"50748947","t":"Show HN: Blur Photo Online","p":2,"c":0,"s":1796317789}
+{"i":"50749041","t":"Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator","p":38,"c":11,"s":1796318140}
+{"i":"50749158","t":"Show HN: CLI to share secrets with post-quantum crypto","p":1,"c":0,"s":1796318531}
+{"i":"50749210","t":"Show HN: Free MCP server for US property and city records","p":1,"c":0,"s":1796318671}
+{"i":"50749274","t":"Show HN: Die Shot, Krillion for tech nerds. Answers zooms deeper into a chip","p":2,"c":0,"s":1796318855}
+{"i":"50749322","t":"Show HN: Chowder: an open-source AI-native SQL engine for multimodal data","p":2,"c":0,"s":1796319021}
+{"i":"50749352","t":"Show HN: Syncsan – a race detector for GPU kernels that sync across blocks","p":2,"c":0,"s":1796319102}
+{"i":"50749407","t":"Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit","p":5,"c":0,"s":1796319272}
+{"i":"50749934","t":"Show HN: Progress on running Xcode on Linux using Darling","p":1,"c":0,"s":1796321215}
+{"i":"50749974","t":"Show HN: SiliconScope – Neural Engine and memory bandwidth monitor, no sudo","p":1,"c":0,"s":1796321372}
+{"i":"50750099","t":"Show HN: Provably – Hold and verify AI agent payments on Stripe and Solana","p":2,"c":0,"s":1796321844}
+{"i":"50750116","t":"Show HN: Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance","p":8,"c":0,"s":1796321891}
+{"i":"50750135","t":"Show HN: A website where you vote on who has done the most for the common good","p":2,"c":0,"s":1796321935}
+{"i":"50750240","t":"Show HN: Limen – Muse as an OpenAI-Compatible API","p":1,"c":0,"s":1796322400}
+{"i":"50750336","t":"Show HN: Lumio – see what your AI coding agents are doing in the MacBook notch","p":1,"c":0,"s":1796322802}
+{"i":"50750407","t":"Show HN: Running a 27B LLM with 176K context on a single RTX 4090","p":1,"c":0,"s":1796323054}
+{"i":"50750539","t":"Show HN: Try to pull one record out of our confidential-computing job platform","p":1,"c":0,"s":1796323586}
+{"i":"50750591","t":"Show HN: Spectrum – A small, fast audio player for Windows","p":2,"c":0,"s":1796323810}
+{"i":"50750751","t":"Show HN: Hup – A persistent terminal multiplexer for Mac & iOS","p":4,"c":0,"s":1796324571}
+{"i":"50750789","t":"Show HN: MicroReel – Play YouTube Shorts while waiting for LLM responses","p":1,"c":0,"s":1796324697}
+{"i":"50750825","t":"Show HN: InClipp – Descript-style editor that Claude can drive (MCP)","p":1,"c":0,"s":1796324828}
+{"i":"50751206","t":"Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have","p":4,"c":0,"s":1796326369}
+{"i":"50751235","t":"Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git","p":1,"c":0,"s":1796326464}
+{"i":"50751269","t":"Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures","p":1,"c":0,"s":1796326602}
+{"i":"50751274","t":"Show HN: Most beautiful campus in your web (photorealistic)","p":3,"c":1,"s":1796326607}
+{"i":"50751471","t":"Show HN: Handroll, like Claude's \"Install as app\" but self-hosted for your phone","p":1,"c":1,"s":1796327631}
+{"i":"50751581","t":"Show HN: A map of 17.000 projects on HN since 2021","p":2,"c":0,"s":1796328184}
+{"i":"50751719","t":"Show HN: KestrelLock – Offline, one-time-purchase Windows privacy utilities","p":1,"c":0,"s":1796328695}
+{"i":"50751979","t":"Show HN: Merlin – An X-ray for Claude/codex/pi sessions (subagents, forks, cost)","p":1,"c":0,"s":1796329898}
+{"i":"50752448","t":"Show HN: I built an adventure game that teaches you chess","p":2,"c":0,"s":1796331776}
+{"i":"50752498","t":"Show HN: Say My Name – talk to your terminal, you still press Enter","p":1,"c":0,"s":1796332115}
+{"i":"50752628","t":"Show HN: [ccbuild] A C++ build system where your build scripts are C++","p":1,"c":0,"s":1796332857}
+{"i":"50752689","t":"Show HN: PosKVM – Open SSH and VNC from the same device card","p":1,"c":0,"s":1796333168}
+{"i":"50752723","t":"Show HN: Kapoof – Black holes and burning paper for closing Mac windows","p":4,"c":2,"s":1796333311}
+{"i":"50752770","t":"Show HN: Spires, standard playing cards game I designed","p":1,"c":0,"s":1796333578}
+{"i":"50752786","t":"Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input","p":3,"c":0,"s":1796333694}
+{"i":"50752883","t":"Show HN: Nanit Camera on Your Mac","p":1,"c":0,"s":1796334189}
+{"i":"50752911","t":"Show HN: OpenLune: AI Development Environments as Code","p":2,"c":1,"s":1796334327}
+{"i":"50752947","t":"Show HN: Marble3 – a 3D game engine for the web","p":2,"c":1,"s":1796334531}
+{"i":"50752967","t":"Show HN:A household emergency plan that runs in the browser","p":1,"c":0,"s":1796334643}
+{"i":"50752974","t":"Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code","p":2,"c":0,"s":1796334673}
+{"i":"50753268","t":"Show HN: Sea Album – 2,896 marine species sorted by colour and habitat","p":1,"c":0,"s":1796336270}
+{"i":"50753293","t":"Show HN: I cut build time and disk use for coding agents in Git worktrees","p":1,"c":0,"s":1796336388}
+{"i":"50753393","t":"Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude","p":1,"c":0,"s":1796336896}
+{"i":"50753441","t":"Show HN: Self-improving Claude Code with turn-counter hook","p":1,"c":0,"s":1796337183}
+{"i":"50753478","t":"Show HN: AI Map Harness – A map generate by AI","p":3,"c":3,"s":1796337394}
+{"i":"50753556","t":"Show HN: VoiceHz – Measure your speaking pitch (Hz) locally with Web Audio","p":1,"c":0,"s":1796337956}
+{"i":"50753715","t":"Show HN: Ulvium – a completely uncensored coding agent with no email sign-up","p":1,"c":0,"s":1796338765}
+{"i":"50753764","t":"Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks","p":1,"c":0,"s":1796339117}
+{"i":"50754008","t":"Show HN: Find out who'll pay for your product and where to reach them","p":1,"c":0,"s":1796340602}
+{"i":"50754438","t":"Show HN: Collect and triage feedback from users and AI agents","p":1,"c":0,"s":1796343126}
+{"i":"50754511","t":"Show HN: Skyofsound – A star map of 6,291 music genres","p":1,"c":0,"s":1796343538}
+{"i":"50754521","t":"Show HN: We crashed agents on 6 frameworks after an approval. All paid twice","p":1,"c":0,"s":1796343585}
+{"i":"50754734","t":"Show HN: Detached – Share a Git repo without the BS","p":2,"c":0,"s":1796344936}
+{"i":"50754759","t":"Show HN: Readback – hear Claude Code and approve its prompts by voice","p":2,"c":0,"s":1796345144}
+{"i":"50754761","t":"Show HN: Am I Post-Quantum?","p":2,"c":2,"s":1796345152}
+{"i":"50754912","t":"Show HN: Acceptance Engineering – Warehouse handoff in a synthetic test","p":1,"c":0,"s":1796346076}
+{"i":"50754917","t":"Show HN: A game I made to practice the word of the day in a sentence","p":3,"c":1,"s":1796346095}
+{"i":"50754976","t":"Show HN: Lurka, open-source tool to find buyers among people engaging on X","p":2,"c":0,"s":1796346587}
+{"i":"50755271","t":"Show HN: Strudel in Tracker Like Interface","p":1,"c":0,"s":1796348752}
+{"i":"50755369","t":"Show HN: FreeAdventWithFriends – A 24-door plain-text advent calendar, one link","p":1,"c":0,"s":1796349646}
+{"i":"50755371","t":"Show HN: An exit interview simulator you can try in the browser","p":1,"c":0,"s":1796349665}
+{"i":"50755409","t":"Show HN: HashCortx surpasses 400 dmg and exe downloads on GitHub releases","p":1,"c":0,"s":1796350067}
+{"i":"50755573","t":"Show HN: Linedesk – Open-source AI phone receptionist you can self-host","p":1,"c":0,"s":1796351341}
+{"i":"50755611","t":"Show HN: Middle Word Hub – Daily word-guessing game based on binary search","p":2,"c":0,"s":1796351659}
+{"i":"50755729","t":"Show HN: Melon – an open-source browser with agent orchestration and remote dev","p":1,"c":0,"s":1796352612}
+{"i":"50755793","t":"Show HN: HopLeads – contactable leads from public filings and tenders","p":3,"c":0,"s":1796352997}
+{"i":"50756178","t":"Show HN: Nails, a Rails-inspired web framework in Rust","p":1,"c":0,"s":1796355892}
